@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Endam Digital — projets web, jeux et expériences</title>
-<meta name="description" content="Endam Digital, un laboratoire de projets web : PronoFoot L1 &amp; LDC, Le Blog des Vérités Cachées, Le Grimoire de Minuit, les cours du labo, Honeygain, et bientôt Qui est le vrai ?, L'Héritage et Minionese Academy.">
+<meta name="description" content="Endam Digital, un laboratoire de projets web : PronoFoot L1 &amp; LDC, Le Blog des Vérités Cachées, Le Grimoire de Minuit, Minionese Academy, les cours du labo, Honeygain, et bientôt Qui est le vrai ? et L'Héritage.">
 <link rel="canonical" href="https://endam-digital.com/">
 <meta name="theme-color" content="#0b0e14">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Endam Digital">
 <meta property="og:title" content="Endam Digital — projets web, jeux et expériences">
-<meta property="og:description" content="Un labo de projets web : pronos foot, satire, grimoire, des cours pour construire tes propres bots, et trois projets en préparation.">
+<meta property="og:description" content="Un labo de projets web : pronos foot, satire, grimoire, langue des Minions, des cours pour construire tes propres bots, et deux jeux en préparation.">
 <meta property="og:url" content="https://endam-digital.com/">
-<meta property="og:image" content="https://endam-digital.com/og-image.png?v=2">
+<meta property="og:image" content="https://endam-digital.com/og-image.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Endam Digital : PronoFoot, Les Vérités Cachées, Le Grimoire de Minuit et le labo de cours">
+<meta property="og:image:alt" content="Endam Digital : PronoFoot, Les Vérités Cachées, Le Grimoire de Minuit, Minionese Academy et le labo de cours">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Endam Digital — projets web, jeux et expériences">
-<meta name="twitter:description" content="Un labo de projets web : pronos foot, satire, grimoire, des cours pour construire tes propres bots, et trois projets en préparation.">
-<meta name="twitter:image" content="https://endam-digital.com/og-image.png?v=2">
+<meta name="twitter:description" content="Un labo de projets web : pronos foot, satire, grimoire, langue des Minions, des cours pour construire tes propres bots, et deux jeux en préparation.">
+<meta name="twitter:image" content="https://endam-digital.com/og-image.png?v=3">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
@@ -158,8 +158,7 @@ h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,3.2vw,32px);lette
 @media (min-width:981px){.grid .c-cours{grid-column:1/-1;min-height:0}}
 
 /* teasing */
-.teasers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-@media (max-width:1100px){.teasers{grid-template-columns:1fr 1fr}.teasers .tease:last-child{grid-column:1/-1}}
+.teasers{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .tease{--a:var(--violet);position:relative;padding:30px;border-radius:var(--r);min-height:260px;overflow:hidden;
   background:linear-gradient(160deg,#141926,#0e121a);border:1px dashed color-mix(in srgb,var(--a) 45%,var(--line));
   display:flex;flex-direction:column}
@@ -333,9 +332,14 @@ nav ul a.nav-sup svg{width:14px;height:14px}
 .card .stretch{position:static!important}
 .card .stretch::after{content:"";position:absolute;inset:0;z-index:1;border-radius:var(--r)}
 .card::before{z-index:0}
-@media (max-width:980px){.grid>.card:last-child .cover{aspect-ratio:400/150}}
+
 @media (max-width:640px){.grid{grid-template-columns:1fr}}
 
+.grid{grid-template-columns:1fr 1fr}
+.grid>.card .cover{aspect-ratio:400/165}
+.c-minion{--a:#ffd23f}
+.card .fan{display:block;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:-2px 0 10px}
+.card .disclaimer{font-size:12px;color:var(--dim);margin-top:12px}
 /* le labo : carte vedette */
 .labo{--a:#3fd8f5;position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:center;margin-top:20px;
   padding:40px;border-radius:calc(var(--r) + 4px);overflow:hidden;border:1px solid color-mix(in srgb,var(--a) 35%,var(--line));
@@ -429,7 +433,7 @@ a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6
       <a class="primary" href="#projets" data-goatcounter-click="hero-projets">Voir les projets <span class="arrow">→</span></a>
       <a class="ghost-btn" href="#labo" data-goatcounter-click="hero-labo">Les cours du labo</a>
     </div>
-    <div class="stats"><div><b>4</b><span>projets en ligne</span></div><div><b>3</b><span>en préparation</span></div><div><b>100 %</b><span>gratuit, sans pub</span></div></div>
+    <div class="stats"><div><b>5</b><span>projets en ligne</span></div><div><b>2</b><span>en préparation</span></div><div><b>100 %</b><span>gratuit, sans pub</span></div></div>
   </div>
   <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 440 440">
 <defs><radialGradient id="hoG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4f7cff" stop-opacity=".35"/><stop offset=".6" stop-color="#9a5cff" stop-opacity=".1"/><stop offset="1" stop-color="#9a5cff" stop-opacity="0"/></radialGradient>
@@ -558,6 +562,28 @@ a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6
       <a class="go stretch" href="https://grimoire.endam-digital.com" data-goatcounter-click="clic-grimoire"><b>Ouvrir le grimoire <span class="arrow">→</span></b><span class="url">grimoire.endam-digital.com</span></a>
       </div>
     </div>
+    <div class="card c-minion reveal">
+      <div class="cover"><svg viewBox="0 0 400 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="cmG" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="#ffd23f" stop-opacity=".28"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="180" fill="#1f1a08"/><rect width="400" height="180" fill="url(#cmG)"/>
+<g fill="#ffd23f" opacity=".14"><text x="214" y="40" font-family="Space Grotesk,sans-serif" font-size="30" font-weight="700" opacity="0">poopaye</text><text x="18" y="34" font-family="Space Grotesk,sans-serif" font-size="28" font-weight="700">poopaye</text><text x="236" y="168" font-family="Space Grotesk,sans-serif" font-size="30" font-weight="700">tank yu</text></g>
+<g font-family="Space Grotesk,Inter,sans-serif" font-weight="700">
+<g transform="translate(44 44)"><rect width="140" height="46" rx="16" fill="#ffd23f"/><path d="M28 46l-7 13 21-13z" fill="#ffd23f"/><text x="70" y="31" font-size="21" fill="#1f1a08" text-anchor="middle">Bello !</text></g>
+<g transform="translate(214 86)"><rect width="150" height="46" rx="16" fill="#2b2410" stroke="#ffd23f" stroke-opacity=".55"/><text x="75" y="30" font-size="17" fill="#ffd23f" text-anchor="middle">= Bonjour !</text></g>
+</g>
+<g transform="translate(150 140) rotate(-14)"><path d="M-26 0C-16 14 14 16 28-4C18 4-10 6-24-6Z" fill="#ffd23f"/><path d="M26-5l5-4" stroke="#7a5a12" stroke-width="3" stroke-linecap="round"/></g>
+</svg><span class="status">En ligne</span></div>
+      <div class="cbody">
+      <div class="top"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M20 9h1a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-1v2.5L17 17h-4"/></svg></div></div>
+      <h3>Minionese Academy</h3>
+      <div class="kind">Apprentissage · Jeux</div>
+      <span class="fan">Projet de fan · non officiel</span>
+      <p>Apprends la langue la plus drôle du cinéma, leçon par leçon : 13 leçons, 8 mini-jeux, un atelier pour fabriquer tes propres mots et un traducteur IA pour enfin comprendre ce que disent ces petits êtres jaunes.</p>
+      <div class="chips"><span>13 leçons</span><span>8 mini-jeux</span><span>Traducteur IA</span><span>En famille</span></div>
+      <a class="go stretch" href="https://minionese.endam-digital.com/" data-goatcounter-click="clic-minionese"><b>Commencer les leçons <span class="arrow">→</span></b><span class="url">minionese.endam-digital.com</span></a>
+      <p class="disclaimer">Site de fan, sans lien avec Illumination ni Universal Pictures.</p>
+      </div>
+    </div>
 
 
   </div>
@@ -663,7 +689,7 @@ a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6
 <section id="bientot" class="wrap">
   <div class="head">
     <div><span class="tag">En préparation</span><h2>Bientôt dans le labo</h2></div>
-    <p>Trois projets. Aucun spoiler. Enfin, presque.</p>
+    <p>Deux projets. Aucun spoiler. Enfin, presque.</p>
   </div>
 
   <div class="teasers">
@@ -701,25 +727,6 @@ a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6
         <p class="sub">Un récit gothique sur deux générations. Vingt ans plus tard, d'autres vivent avec ce que tu as décidé.</p>
         <div class="meta"><span>Jeu narratif</span><span>Choix et conséquences</span><span>Deux générations</span></div>
         <a class="notify" href="https://tally.so/r/0QNblB?jeu=L%27H%C3%A9ritage" target="_blank" rel="noopener" data-jeu="L&#39;Héritage" data-goatcounter-click="alerte-heritage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Me prévenir au lancement</a>
-      </div>
-    </article>
-
-    <article class="tease t-minion reveal">
-      <svg class="tart" viewBox="0 -12 400 144" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
-<rect y="-12" width="400" height="144" fill="#1f1a08"/>
-<g font-family="Space Grotesk,sans-serif" font-weight="700">
-<g transform="translate(40 26)"><rect width="120" height="40" rx="14" fill="#ffd23f"/><path d="M24 40l-6 12 18-12z" fill="#ffd23f"/><text x="60" y="27" font-size="18" fill="#1f1a08" text-anchor="middle">Bello !</text></g>
-<g transform="translate(232 54)"><rect width="128" height="40" rx="14" fill="#2b2410" stroke="#ffd23f" stroke-opacity=".5"/><text x="64" y="26" font-size="15" fill="#ffd23f" text-anchor="middle">= Bonjour !</text></g>
-</g></svg>
-      <div class="tbody">
-        <span class="soon">En développement</span>
-        <h3>Minionese Academy</h3>
-        <span class="fan">Projet de fan · non officiel</span>
-        <p class="hook">Apprends la langue la plus drôle du cinéma, leçon par leçon.</p>
-        <p class="sub">Des leçons progressives, des mini-jeux et un traducteur IA pour enfin comprendre ce que disent ces petits êtres jaunes.</p>
-        <div class="meta"><span>Apprentissage ludique</span><span>Mini-jeux</span><span>Traducteur IA</span></div>
-        <a class="notify" href="https://tally.so/r/0QNblB?jeu=Minionese%20Academy" target="_blank" rel="noopener" data-jeu="Minionese Academy" data-goatcounter-click="alerte-minionese"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Me prévenir au lancement</a>
-        <p class="disclaimer">Site de fan, sans lien avec Illumination ni Universal Pictures.</p>
       </div>
     </article>
   </div>
