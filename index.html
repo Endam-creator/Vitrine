@@ -64,23 +64,6 @@ a{color:inherit;text-decoration:none}
   background-size:44px 44px;
   mask-image:linear-gradient(to bottom,#000 0,transparent 75%);-webkit-mask-image:linear-gradient(to bottom,#000 0,transparent 75%);}
 
-/* bandeau de saison */
-.season{--a:#ff8a3d;position:relative;z-index:11;display:none;
-  background:linear-gradient(90deg,color-mix(in srgb,var(--a) 22%,#0b0e14),#141022 60%,color-mix(in srgb,var(--a) 14%,#0b0e14));
-  border-bottom:1px solid color-mix(in srgb,var(--a) 35%,transparent)}
-.season.on{display:block}
-.season .wrap{display:flex;align-items:center;justify-content:center;gap:14px;min-height:48px;padding-block:8px}
-.season a.go-s{display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--text);text-align:center}
-.season a.go-s b{color:var(--a);font-weight:600}
-.season a.go-s .arrow{transition:transform .25s}
-.season a.go-s:hover .arrow{transform:translateX(4px)}
-.season .ico{display:inline-flex;color:var(--a)}
-.season .ico svg{width:20px;height:20px}
-.season button{position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--muted);
-  font-size:20px;line-height:1;cursor:pointer;padding:6px 8px;border-radius:8px}
-.season button:hover{color:var(--text);background:rgba(255,255,255,.06)}
-.season button:focus-visible{outline:2px solid var(--a);outline-offset:1px}
-@media (max-width:520px){.season .wrap{justify-content:flex-start;padding-right:44px}.season a.go-s{font-size:13.5px;text-align:left}}
 
 /* nav */
 nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
@@ -201,33 +184,6 @@ footer{padding:40px 0 50px;color:var(--dim);font-size:13px;border-top:1px solid 
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a:hover{color:var(--text)}
 
-/* quoi de neuf */
-.news{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:20px}
-.tile{--a:var(--cyan);position:relative;display:flex;flex-direction:column;padding:24px;border-radius:var(--r);
-  background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .25s,border-color .25s}
-.tile:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--a) 55%,var(--line))}
-.tile .src{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--a);margin-bottom:14px;display:flex;align-items:center;gap:8px}
-.tile .src::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--a)}
-.tile h3{font-family:"Space Grotesk",sans-serif;font-size:19px;line-height:1.3;
-  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tile .when{font-size:13px;color:var(--dim);margin-top:8px}
-.tile .txt{font-size:14px;color:var(--muted);margin-top:14px;line-height:1.55}
-.tile .more{margin-top:auto;padding-top:16px;font-size:14px;font-weight:600}
-.tile:hover .arrow{transform:translateX(5px)}
-.t-art{--a:#ff4d5e;padding:0}
-.t-art .thumb{position:relative;aspect-ratio:16/7;background:#1a1f2b center/cover no-repeat;border-bottom:1px solid var(--line)}
-.parody{position:absolute;left:14px;top:14px;font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;
-  color:#fff;background:#ff4d5e;padding:6px 10px;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.4);transform:rotate(-3deg)}
-.t-art .body{padding:20px 24px 24px;display:flex;flex-direction:column;flex:1}
-.t-sab,.t-moon{--a:#b48cff}
-.big{font-family:"Space Grotesk",sans-serif;font-size:34px;font-weight:700;line-height:1.1}
-.count{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;color:var(--a);
-  background:color-mix(in srgb,var(--a) 12%,transparent);border:1px solid color-mix(in srgb,var(--a) 30%,transparent);border-radius:99px;padding:3px 11px}
-.moonrow{display:flex;align-items:center;gap:16px}
-.moonrow svg{width:64px;height:64px;flex:none;filter:drop-shadow(0 0 16px rgba(244,236,216,.18))}
-.moonrow .big{font-size:22px}
-@media (max-width:980px){.news{grid-template-columns:1fr 1fr}.t-art{grid-column:1/-1}}
-@media (max-width:620px){.news{grid-template-columns:1fr}}
 
 /* soutenir */
 nav ul a.nav-sup{display:inline-flex;align-items:center;gap:6px;color:#ffb3c1;padding:6px 12px;margin:-6px 0;border-radius:99px;
@@ -406,12 +362,6 @@ a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6
 <body>
 <div class="bg"></div>
 
-<div class="season" id="season" role="region" aria-label="À la une">
-  <div class="wrap">
-    <a class="go-s" id="season-link" href="#"><span class="ico" id="season-ico" aria-hidden="true"></span><span id="season-txt"></span><span class="arrow">→</span></a>
-  </div>
-  <button type="button" id="season-close" aria-label="Masquer le bandeau">×</button>
-</div>
 <nav>
   <div class="wrap">
     <a href="#" class="brand">ENDAM <span>DIGITAL</span></a>
@@ -645,47 +595,6 @@ a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6
   <p class="aside-link reveal">Aussi sur Endam Digital : <a href="https://honeygain.endam-digital.com" rel="sponsored" data-goatcounter-click="clic-honeygain">un avis honnête sur Honeygain, l'appli qui rémunère ta bande passante <span class="arrow">→</span></a> <span class="dim">(lien de parrainage)</span></p>
 </section>
 
-<section id="nouveautes" class="wrap">
-  <div class="head">
-    <div><span class="tag">En direct des projets</span><h2>Quoi de neuf</h2></div>
-    <p>Mis à jour automatiquement.</p>
-  </div>
-
-  <div class="news">
-    <a class="tile t-art reveal" id="n-art" data-goatcounter-click="neuf-article" href="https://les-verites-cachees.endam-digital.com/">
-      <div class="thumb" id="n-art-img"><span class="parody">Parodie</span></div>
-      <div class="body">
-        <span class="src">Vérités Cachées · Dernière parodie</span>
-        <h3 id="n-art-title">Les dernières révélations qu'ils ne veulent pas que tu lises</h3>
-        <div class="when" id="n-art-date">Nouvel article régulièrement</div>
-        <div class="more">Lire l'article <span class="arrow">→</span></div>
-      </div>
-    </a>
-
-    <a class="tile t-sab reveal" id="n-sab" data-goatcounter-click="neuf-sabbat" href="https://grimoire.endam-digital.com/sabbats/">
-      <span class="src">Grimoire · Prochain sabbat</span>
-      <div class="big" id="n-sab-name">La roue de l'année</div>
-      <div class="when" id="n-sab-date">Huit fêtes, du solstice à Samhain</div>
-      <div><span class="count" id="n-sab-count">Voir le calendrier</span></div>
-      <p class="txt" id="n-sab-txt">Les huit fêtes de la roue de l'année, leurs rituels, leurs recettes et leur histoire.</p>
-      <div class="more">Préparer la fête <span class="arrow">→</span></div>
-    </a>
-
-    <a class="tile t-moon reveal" id="n-moon" data-goatcounter-click="neuf-lune" href="https://grimoire.endam-digital.com/">
-      <span class="src">Grimoire · La lune ce soir</span>
-      <div class="moonrow">
-        <svg id="n-moon-svg" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#221d2e" stroke="#3a3249"/></svg>
-        <div>
-          <div class="big" id="n-moon-name">Lune du jour</div>
-          <div class="when" id="n-moon-meta">Phase et conseils du soir</div>
-        </div>
-      </div>
-      <p class="txt" id="n-moon-txt">Chaque soir, la phase de la lune et les sorts qui vont avec.</p>
-      <div class="more">Ce soir dans le grimoire <span class="arrow">→</span></div>
-    </a>
-  </div>
-</section>
-
 <section id="bientot" class="wrap">
   <div class="head">
     <div><span class="tag">En préparation</span><h2>Bientôt dans le labo</h2></div>
@@ -783,7 +692,7 @@ a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6
 <footer>
   <div class="wrap">
     <span>© <span id="y">2026</span> Endam Digital</span>
-    <span><a href="#projets">Projets</a> · <a href="#labo">Cours</a> · <a href="#nouveautes">Quoi de neuf</a> · <a href="#bientot">Bientôt</a> · <a href="/soutenir/" data-goatcounter-click="lien-soutenir">Soutenir</a> · <a href="/mentions-legales/">Mentions légales</a></span>
+    <span><a href="#projets">Projets</a> · <a href="#labo">Cours</a> · <a href="#bientot">Bientôt</a> · <a href="/soutenir/" data-goatcounter-click="lien-soutenir">Soutenir</a> · <a href="/mentions-legales/">Mentions légales</a></span>
   </div>
 </footer>
 
@@ -821,102 +730,6 @@ document.querySelectorAll(".progress[data-recu]").forEach(function(p){
   });
 })();
 
-/* ---------- Bandeau de saison ----------
-   Pour ajouter une saison : une ligne de plus dans SAISONS.
-   debut / fin au format "MM-JJ" (inclus). La première saison active l'emporte. */
-(function(){
-  var SAISONS=[
-    {id:"samhain",debut:"10-01",fin:"11-01",ico:"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 7c-5 0-8 2.5-8 6.5S7 20 12 20s8-2.5 8-6.5S17 7 12 7z\"/><path d=\"M12 7c-2 0-3 3-3 6.5S10 20 12 20s3-3 3-6.5S14 7 12 7z\"/><path d=\"M12 7V4.5c0-.8.6-1.5 1.5-1.5\"/></svg>",couleur:"#ff8a3d",
-     txt:"<b>Samhain approche</b> : 8 sorts pour la nuit du 31 octobre",
-     url:"https://grimoire.endam-digital.com/sabbats/samhain/"},
-    {id:"pronofoot-serveur",debut:"11-02",fin:"11-30",ico:"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 4h8v5a4 4 0 0 1-8 0V4z\"/><path d=\"M8 6H5.5a1.5 1.5 0 0 0 0 3c.8 0 1.6.4 2.5 1\"/><path d=\"M16 6h2.5a1.5 1.5 0 0 1 0 3c-.8 0-1.6.4-2.5 1\"/><path d=\"M12 13v3\"/><path d=\"M8.5 20h7\"/><path d=\"M9.5 20c0-2 1-4 2.5-4s2.5 2 2.5 4\"/></svg>",couleur:"#f5c23f",
-     txt:"<b>PronoFoot arrive sur ton serveur Discord</b> : inscris-toi pour être prévenu",
-     url:"#projets"},
-    {id:"yule",debut:"12-01",fin:"12-23",ico:"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 10h6v10H9z\"/><path d=\"M12 10V8\"/><path d=\"M12 3c1.3 1.4 1.8 2.4 1.8 3.2A1.8 1.8 0 0 1 12 8a1.8 1.8 0 0 1-1.8-1.8C10.2 5.4 10.7 4.4 12 3z\"/><path d=\"M7 20h10\"/></svg>",couleur:"#f2c46b",
-     txt:"<b>Yule, la nuit la plus longue</b> : rituels et recettes du solstice d'hiver",
-     url:"https://grimoire.endam-digital.com/sabbats/yule/"}
-  ];
-  var d=new Date(),md=("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);
-  var s=SAISONS.filter(function(x){return md>=x.debut&&md<=x.fin})[0];
-  if(!s)return;
-  var cle="bandeau-ferme-"+s.id+"-"+d.getFullYear();
-  try{if(localStorage.getItem(cle))return}catch(e){}
-  var b=document.getElementById("season");
-  b.style.setProperty("--a",s.couleur);
-  document.getElementById("season-ico").innerHTML=s.ico;
-  document.getElementById("season-txt").innerHTML=s.txt;
-  var l=document.getElementById("season-link");
-  l.href=s.url;l.setAttribute("data-goatcounter-click","bandeau-"+s.id);
-  b.classList.add("on");
-  document.getElementById("season-close").addEventListener("click",function(){
-    b.classList.remove("on");try{localStorage.setItem(cle,"1")}catch(e){}
-  });
-})();
-
-/* ---------- Quoi de neuf ---------- */
-(function(){
-  function $(id){return document.getElementById(id)}
-
-  // Dernier article du blog (articles.json, servi par GitHub Pages)
-  var BLOG="https://les-verites-cachees.endam-digital.com/";
-  fetch(BLOG+"articles.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(list){
-    if(!Array.isArray(list)||!list.length)return;
-    var a=list.slice().sort(function(x,y){return String(y.published||"").localeCompare(String(x.published||""))})[0];
-    if(!a||!a.id||!a.title)return;
-    $("n-art").href=BLOG+"articles/"+encodeURIComponent(a.id)+".html";
-    $("n-art-title").textContent=a.title;
-    $("n-art-date").textContent=a.date||"";
-    if(a.img)$("n-art-img").style.backgroundImage='url("'+BLOG+String(a.img).replace(/"/g,"")+'")';
-  }).catch(function(){});
-
-
-  // Prochain sabbat (mêmes dates que le Grimoire)
-  var SAB=[
-    ["samhain","Samhain",9,31,"31 octobre – 1ᵉʳ novembre","La nuit où le voile entre les vivants et les morts devient le plus fin."],
-    ["yule","Yule",11,21,"Solstice d’hiver · 20–23 décembre","La nuit la plus longue : le soleil renaît et les jours rallongent."],
-    ["imbolc","Imbolc",1,1,"1ᵉʳ – 2 février","Les premiers signes du printemps et la fête de Brigid."],
-    ["ostara","Ostara",2,20,"Équinoxe de printemps · 19–21 mars","Le jour égale la nuit, puis la lumière l’emporte."],
-    ["beltane","Beltane",4,1,"30 avril – 1ᵉʳ mai","« Le feu brillant » : grands feux et protection des troupeaux."],
-    ["litha","Litha",5,21,"Solstice d’été · 20–22 juin","Le jour le plus long, sommet de la puissance du soleil."],
-    ["lughnasadh","Lughnasadh",7,1,"1ᵉʳ août","La première moisson, en l’honneur du dieu Lug."],
-    ["mabon","Mabon",8,22,"Équinoxe d’automne · 21–23 septembre","La seconde moisson : désormais, l’obscurité l’emporte."]];
-  var now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),best=null,bestDays=1e9;
-  SAB.forEach(function(sb){
-    var d=new Date(today.getFullYear(),sb[2],sb[3]);if(d<today)d=new Date(today.getFullYear()+1,sb[2],sb[3]);
-    var days=Math.round((d-today)/864e5);if(days<bestDays){bestDays=days;best=sb}
-  });
-  if(best){
-    $("n-sab").href="https://grimoire.endam-digital.com/sabbats/"+best[0]+"/";
-    $("n-sab-name").textContent=best[1];
-    $("n-sab-date").textContent=best[4];
-    $("n-sab-txt").textContent=best[5];
-    $("n-sab-count").textContent=bestDays===0?"C'est aujourd'hui !":bestDays===1?"C'est demain":"Dans "+bestDays+" jours";
-  }
-
-  // Lune du soir (même calcul que le Grimoire)
-  var SYN=29.530588853,REF=Date.UTC(2000,0,6,18,14)/864e5;
-  var age=((now.getTime()/864e5-REF)%SYN+SYN)%SYN,p=age/SYN,lit=(1-Math.cos(2*Math.PI*p))/2;
-  var PH=[["Nouvelle lune",1.85,"Temps du repos et des graines : écris tes intentions pour le cycle qui commence."],
-          ["Premier croissant",7.38,"L’énergie monte : moment idéal pour la chance et les nouveaux projets."],
-          ["Premier quartier",9.23,"Temps de l’effort et des décisions : courage et persévérance."],
-          ["Gibbeuse croissante",12.92,"On peaufine et on nourrit ce qui a été commencé."],
-          ["Pleine lune",16.62,"Le sommet du cycle : gratitude, divination, pierres à recharger."],
-          ["Gibbeuse décroissante",20.3,"Temps du partage et de la reconnaissance. On commence à trier."],
-          ["Dernier quartier",24,"On tranche et on lâche prise : sorts de coupure et de bannissement."],
-          ["Dernier croissant",27.68,"Nettoyage, purification de la maison, repos avant le renouveau."],
-          ["Nouvelle lune",99,"Temps du repos et des graines : écris tes intentions pour le cycle qui commence."]];
-  var ph=PH.filter(function(x){return age<x[1]})[0],name=ph[0];
-  $("n-moon-txt").textContent=ph[2];
-  function path(p,r,c){var k=Math.cos(2*Math.PI*p),rx=Math.abs(k)*r,top=c+","+(c-r),bot=c+","+(c+r);
-    if(p<.5)return"M"+top+" A"+r+","+r+" 0 0 1 "+bot+" A"+rx+","+r+" 0 0 "+(k>0?0:1)+" "+top+"Z";
-    return"M"+top+" A"+r+","+r+" 0 0 0 "+bot+" A"+rx+","+r+" 0 0 "+(k>0?1:0)+" "+top+"Z"}
-  var svg='<defs><radialGradient id="mg" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#f4ecd8"/><stop offset="1" stop-color="#cdbf9f"/></radialGradient></defs><circle cx="50" cy="50" r="50" fill="#221d2e" stroke="#3a3249"/>';
-  if(lit>.995)svg+='<circle cx="50" cy="50" r="50" fill="url(#mg)"/>';else if(lit>.005)svg+='<path d="'+path(p,50,50)+'" fill="url(#mg)"/>';
-  $("n-moon-svg").innerHTML=svg;
-  $("n-moon-name").textContent=name;
-  var toFull=Math.round(((SYN/2-age)+SYN)%SYN);
-  $("n-moon-meta").textContent=Math.round(lit*100)+" % éclairée"+(name==="Pleine lune"?"":" · pleine lune dans "+toFull+" j");
-})();
 </script>
 <script data-goatcounter="https://endam-digital.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
