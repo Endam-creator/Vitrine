@@ -23,7 +23,7 @@
 @font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Inter";src:url(/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Inter";src:url(/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{--bg:#0b0e14;--card:#131822;--line:#232a37;--text:#e9edf5;--muted:#8e98ab;--dim:#5d6678;
+:root{--bg:#0b0e14;--card:#131822;--line:#232a37;--text:#e9edf5;--muted:#8e98ab;--dim:#7f899c;
   --cyan:#3fd8f5;--blue:#4f7cff;--violet:#9a5cff;--grad:linear-gradient(100deg,#3fd8f5,#4f7cff 50%,#9a5cff);--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:radial-gradient(700px 420px at 15% -5%,rgba(63,216,245,.1),transparent 70%),
@@ -39,7 +39,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 nav a.back{font-size:14px;color:var(--muted);text-decoration:none}
 nav a.back:hover{color:var(--text)}
 main{padding-block:52px 70px}
-.tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);display:block;margin-bottom:8px}
+.tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:8px}
 h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(32px,5.5vw,48px);line-height:1.1;letter-spacing:-.02em}
 h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{color:var(--muted);font-size:clamp(16px,2vw,18px);margin-top:16px;max-width:640px}
@@ -115,6 +115,7 @@ footer a:hover{color:var(--text)}
     <div class="progress" data-recu="0" data-objectif="25" data-devise="$">
       <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" aria-label="Collecte en cours"><div class="fill"></div></div>
       <div class="lbl"><span><b class="recu">0 $</b> sur 25 $</span><span class="msg">Le premier café lance la barre ☕</span></div>
+      <small style="display:block;margin-top:8px;font-size:12px;color:var(--dim)">Mise à jour à la main après chaque don, sous quelques jours.</small>
     </div>
     <div class="cta">
       <a class="btn" id="kofi" href="https://ko-fi.com/endam_digital" target="_blank" rel="noopener" data-goatcounter-click="don-kofi">
