@@ -6,7 +6,7 @@
 <title>Mentions légales — Endam Digital</title>
 <meta name="description" content="Mentions légales et informations sur les données personnelles du site endam-digital.com.">
 <link rel="canonical" href="https://endam-digital.com/mentions-legales/">
-<meta name="theme-color" content="#0b0e14">
+<meta name="theme-color" content="#1f44d6">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -37,12 +37,44 @@ section p{color:#c4cbd8;font-size:15px}
 section p+p{margin-top:10px}
 footer{padding-block:28px 40px;color:var(--dim);font-size:13px;border-top:1px solid rgba(255,255,255,.05)}
 @media (max-width:520px){.wrap{padding-inline:16px}section{padding:20px}}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+/* ===== charte 2026-12 : blanc, encre, cobalt ===== */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1320);--card:light-dark(#ffffff,#141a2b);--line:light-dark(#e2e5ec,#262c3d);--text:light-dark(#15171c,#eef1f8);
+  --muted:light-dark(#555c6b,#a9b0c0);--dim:light-dark(#5f6676,#99a1b3);--cyan:light-dark(#1a39b8,#6f8cff);--pale:light-dark(#eef2ff,#161c30);--cob:#1f44d6;--grad:var(--cob)}
+body{background:var(--bg);color:var(--text);font:17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.brand,.cost .price{font-family:"Schibsted Grotesk",system-ui,sans-serif}
+h1{font-weight:800;line-height:1.05}h1 em{background:none;-webkit-background-clip:initial;background-clip:initial;color:inherit}
+h2,h3{font-weight:800;letter-spacing:-.01em}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd23f}
+nav{background:var(--cob);border-bottom:0}
+nav .wrap{height:64px}
+.brand{letter-spacing:-.01em;font-size:19px;font-weight:800;color:#fff}
+.brand span{background:none;-webkit-background-clip:initial;background-clip:initial;color:#fff}
+nav a.back{color:#dfe6ff;font-size:15px}nav a.back:hover{color:#fff}
+.tag,.goal .k{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600;color:var(--muted)}
+.goal .k::before{display:none}
+.goal{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.goal p,.promise li,section p{color:var(--muted)}
+.progress .bar{background:var(--pale);border:0;height:12px}
+.progress .fill{background:var(--cob)}
+.btn{background:#ffd23f;color:#15171c;border-radius:8px;min-height:48px;font-size:16px}
+.btn:hover{transform:none;box-shadow:none;background:#ffc400}
+.cost{border-radius:10px}
+.cost .ic{color:var(--cob);background:var(--pale);border:0}
+.promise li::before{background:var(--cob)}
+section{background:var(--card)!important;border-color:var(--line)!important;border-radius:12px!important}
+footer{border-top:1px solid var(--line)}
+footer a{color:var(--muted)}
 </style>
 </head>
 <body>
 <nav>
   <div class="wrap">
-    <a href="/" class="brand">ENDAM <span>DIGITAL</span></a>
+    <a href="/" class="brand">Endam Digital</a>
     <a href="/" class="back">← Retour aux projets</a>
   </div>
 </nav>
