@@ -6,7 +6,7 @@
 <title>Mentions légales — Endam Digital</title>
 <meta name="description" content="Mentions légales et informations sur les données personnelles du site endam-digital.com.">
 <link rel="canonical" href="https://endam-digital.com/mentions-legales/">
-<meta name="theme-color" content="#1f44d6">
+<meta name="theme-color" content="#ffd23f">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -37,38 +37,32 @@ section p{color:#c4cbd8;font-size:15px}
 section p+p{margin-top:10px}
 footer{padding-block:28px 40px;color:var(--dim);font-size:13px;border-top:1px solid rgba(255,255,255,.05)}
 @media (max-width:520px){.wrap{padding-inline:16px}section{padding:20px}}
-@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
-/* ===== charte 2026-12 : blanc, encre, cobalt ===== */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1320);--card:light-dark(#ffffff,#141a2b);--line:light-dark(#e2e5ec,#262c3d);--text:light-dark(#15171c,#eef1f8);
-  --muted:light-dark(#555c6b,#a9b0c0);--dim:light-dark(#5f6676,#99a1b3);--cyan:light-dark(#1a39b8,#6f8cff);--pale:light-dark(#eef2ff,#161c30);--cob:#1f44d6;--grad:var(--cob)}
-body{background:var(--bg);color:var(--text);font:17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
-h1,h2,h3,.brand,.cost .price{font-family:"Schibsted Grotesk",system-ui,sans-serif}
-h1{font-weight:800;line-height:1.05}h1 em{background:none;-webkit-background-clip:initial;background-clip:initial;color:inherit}
-h2,h3{font-weight:800;letter-spacing:-.01em}
-a:focus-visible,button:focus-visible{outline:3px solid #ffd23f}
-nav{background:var(--cob);border-bottom:0}
-nav .wrap{height:64px}
-.brand{letter-spacing:-.01em;font-size:19px;font-weight:800;color:#fff}
-.brand span{background:none;-webkit-background-clip:initial;background-clip:initial;color:#fff}
-nav a.back{color:#dfe6ff;font-size:15px}nav a.back:hover{color:#fff}
-.tag,.goal .k{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600;color:var(--muted)}
+@font-face{font-family:"Archivo";src:url(/fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations"),url(/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+/* ===== charte pop 2026-12 : aplats, trait noir, ombres franches ===== */
+:root{color-scheme:light;--bg:#fff6e5;--card:#ffffff;--line:#141414;--text:#141414;--muted:#2b2b2b;--dim:#3d3d3d;--cyan:#141414;--grad:#141414;--sun:#ffd23f;--pink:#ff7eb6;--mint:#3ee0b0}
+body{background:var(--bg);color:var(--text);font:17px/1.55 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.brand,.cost .price{font-family:"Archivo",system-ui,sans-serif;font-weight:900;font-stretch:112%;letter-spacing:-.015em}
+h1{line-height:1.02}h1 em{background:none;-webkit-background-clip:initial;background-clip:initial;color:inherit}
+a{color:var(--text);text-decoration-thickness:2px;text-underline-offset:4px}
+a:focus-visible,button:focus-visible{outline:4px solid #141414;outline-offset:3px}
+nav{background:#141414;border-bottom:0}nav .wrap{height:66px}
+.brand,.brand span{background:none;-webkit-background-clip:initial;background-clip:initial;color:#fff;letter-spacing:-.01em;font-size:20px}
+nav a.back{color:#fff;font-weight:700;font-size:15px}nav a.back:hover{text-decoration:underline}
+main{padding-block:56px 72px}
+.tag,.goal .k{display:inline-block;text-transform:none;letter-spacing:0;font-size:14.5px;font-weight:800;color:#141414;background:var(--sun);border:2px solid #141414;border-radius:99px;padding:3px 12px}
 .goal .k::before{display:none}
-.goal{background:var(--card);border:1px solid var(--line);border-radius:12px}
-.goal p,.promise li,section p{color:var(--muted)}
-.progress .bar{background:var(--pale);border:0;height:12px}
-.progress .fill{background:var(--cob)}
-.btn{background:#ffd23f;color:#15171c;border-radius:8px;min-height:48px;font-size:16px}
-.btn:hover{transform:none;box-shadow:none;background:#ffc400}
-.cost{border-radius:10px}
-.cost .ic{color:var(--cob);background:var(--pale);border:0}
-.promise li::before{background:var(--cob)}
-section{background:var(--card)!important;border-color:var(--line)!important;border-radius:12px!important}
-footer{border-top:1px solid var(--line)}
-footer a{color:var(--muted)}
+.lead,.goal p,.promise li,section p,.cost span,.fine{color:#2b2b2b;font-weight:500}
+.goal,section,.cost,.fine{background:#fff!important;border:3px solid #141414!important;border-radius:16px!important;box-shadow:6px 6px 0 #141414}
+.goal{background:var(--pink)!important}
+.progress .bar{background:#fff6e5;border:3px solid #141414;height:22px}
+.progress .fill{background:#ff7a3d}
+.progress .lbl{color:#141414;font-weight:700}
+.btn{background:var(--sun);color:#141414;border:3px solid #141414;border-radius:14px;min-height:50px;font-size:16.5px;font-weight:800;box-shadow:4px 4px 0 #141414}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #141414}
+.cost .ic{color:#141414;background:var(--mint);border:2px solid #141414}
+.promise li::before{background:#141414}
+.cta small{color:#141414;font-weight:600}
+footer{border-top:3px solid #141414;background:#141414;color:#fff}footer a{color:#fff}
 </style>
 </head>
 <body>

@@ -18,19 +18,18 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-  @font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-800-normal.woff2) format("woff2");font-weight:800}
-  @font-face{font-family:"Schibsted Grotesk";src:url(/fonts/schibsted-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400}
-  h1{font-weight:800;letter-spacing:-.02em}
-  :root{--bg:#1f44d6;--text:#ffffff;--muted:#dfe6ff;--line:rgba(255,255,255,.55)}
+  @font-face{font-family:"Archivo";src:url(/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+  h1{font-weight:900;font-stretch:112%;letter-spacing:-.015em}
+  :root{--bg:#ffd23f;--text:#141414;--muted:#2b2b2b;--line:#141414}
   *{box-sizing:border-box;margin:0}
   body{min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:var(--bg);
-    color:var(--text);font:17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,Segoe UI,sans-serif;text-align:center}
+    color:var(--text);font:17px/1.6 "Archivo",system-ui,-apple-system,Segoe UI,sans-serif;text-align:center}
   img{width:160px;height:auto;margin-bottom:12px;border-radius:16px}
   h1{font-size:clamp(26px,5vw,36px);margin:8px 0 10px}
   p{color:var(--muted);max-width:460px;margin:0 auto}
   .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
   a{padding:12px 20px;border-radius:12px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600}
-  a.main{background:#fff;border:0;color:#1f44d6}
+  a{border:3px solid #141414!important;box-shadow:4px 4px 0 #141414;background:#fff}a.main{background:#141414;color:#fff}
 </style>
 </head>
 <body>
