@@ -138,7 +138,7 @@ footer{border-top:3px solid #141414;background:#141414;color:#fff}footer a{color
     <span class="k">Objectif en cours</span>
     <h3 id="goal-title">Qui est le vrai ? sur Android</h3>
     <p>Le compte développeur Google Play coûte 25 $, une seule fois. C'est la porte d'entrée pour publier le jeu de soirée sur le Play Store, puis les projets suivants.</p>
-    <div class="progress" data-recu="0" data-objectif="25" data-devise="$">
+    <div class="progress" hidden data-recu="0" data-objectif="25" data-devise="$">
       <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" aria-label="Collecte en cours"><div class="fill"></div></div>
       <div class="lbl"><span><b class="recu">0 $</b> sur 25 $</span><span class="msg">Le premier café lance la barre ☕</span></div>
       <small style="display:block;margin-top:8px;font-size:12px;color:var(--dim)">Mise à jour à la main après chaque don, sous quelques jours.</small>
@@ -204,9 +204,11 @@ footer{border-top:3px solid #141414;background:#141414;color:#fff}footer a{color
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <script data-goatcounter="https://endam-digital.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
-/* Collecte : changer data-recu ci-dessus (et sur la page d'accueil) à chaque don. */
+/* Collecte : changer data-recu ci-dessus (et sur la page d'accueil) à chaque don.
+   La jauge reste masquée tant que data-recu vaut 0. */
 document.querySelectorAll(".progress[data-recu]").forEach(function(p){
   var r=parseFloat(p.dataset.recu)||0,o=parseFloat(p.dataset.objectif)||1,d=p.dataset.devise||"€";
+  p.hidden=r<=0;
   var pct=Math.min(100,Math.round(r/o*100));
   p.querySelector(".recu").textContent=(r%1?r.toFixed(2):r)+" "+d;
   p.querySelector(".bar").setAttribute("aria-valuenow",r);

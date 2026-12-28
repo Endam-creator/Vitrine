@@ -74,7 +74,7 @@ header nav a.nsup{background:var(--pink);color:var(--ink);padding:8px 15px;borde
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,60px);align-items:center}
 .hero h1{font-size:clamp(42px,6.4vw,80px)}
 .hero p{font-size:clamp(17px,1.6vw,19.5px);margin-top:24px;max-width:30em;font-weight:500}
-.hero .acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero .acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:32px}
 .facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .facts span{background:#fff;border:3px solid var(--ink);border-radius:99px;padding:6px 16px;font-weight:700;font-size:15px}
 .facts b{font-weight:900;margin-right:4px}
@@ -95,12 +95,12 @@ header nav a.nsup{background:var(--pink);color:var(--ink);padding:8px 15px;borde
   <div class="w">
     <div>
       <h1>Des sites, des bots et des jeux, faits pour être utilisés.</h1>
-      <p>Endam Digital est un atelier indépendant : un bot de pronostics foot, un blog satirique, un grimoire en ligne, une académie pour parler Minion, et des cours pour construire tes propres projets. Tout est gratuit et sans publicité.</p>
+      <p>Un grimoire, un bot foot, des cours de Raspberry Pi : des projets gratuits à essayer tout de suite.</p>
       <div class="acts">
         <a class="btn" href="#projets" data-goatcounter-click="hero-projets">Voir les projets</a>
-        <a class="btn lt" href="#labo" data-goatcounter-click="hero-labo">Suivre un cours</a>
+        <a class="lk" href="#labo" data-goatcounter-click="hero-labo">Suivre un cours</a>
       </div>
-      <div class="facts"><span><b>5</b> projets en ligne</span><span><b>2</b> jeux en préparation</span><span><b>0</b> publicité</span></div>
+      <div class="facts"><span><b>5</b> projets en ligne</span><span><b>2</b> jeux en préparation</span><span><b>0</b> bannière publicitaire</span></div>
     </div>
     <div class="stack" aria-hidden="true">
       <div class="win s2"><div class="bar"><i></i><i></i><i></i><span>grimoire.endam-digital.com</span></div><img src="/img/grimoire.jpg" alt="" width="1280" height="800"></div>
@@ -136,24 +136,24 @@ header nav a.nsup{background:var(--pink);color:var(--ink);padding:8px 15px;borde
 .intro p{max-width:30em;font-weight:500}
 @media(max-width:860px){.band .w{grid-template-columns:1fr}.band.flip .shot{order:0}}
 </style>
-<section class="intro" id="projets"><div class="w"><h2>Les projets en ligne</h2><p>Chaque projet a son propre site. Tous sont gratuits, sans compte à créer et sans publicité.</p></div></section>
+<section class="intro" id="projets"><div class="w"><h2>Les projets en ligne</h2><p>Chaque projet a son propre site. Tous sont gratuits et sans publicité, hors un lien de parrainage signalé en bas de page. PronoFoot passe par Discord, les autres s'ouvrent directement dans le navigateur.</p></div></section>
 <div id="list"></div>
 
 <style>
 .labo{background:var(--sky)}
-.labo h2{font-size:clamp(34px,4.4vw,54px);margin-top:16px}
 .courses{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
 .courses li{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:14px 18px;box-shadow:4px 4px 0 var(--ink)}
 .courses b{display:block;font-weight:900;font-stretch:108%;font-size:18px}
 .courses span{font-size:15.5px}
 </style>
-<section class="band labo flip" id="labo">
+<section class="band labo" id="labo">
   <div class="w">
+    <a class="shot" href="https://labo.endam-digital.com/" aria-label="Ouvrir le labo" data-goatcounter-click="clic-cours-capture"><div class="bar"><i></i><i></i><i></i><span>labo.endam-digital.com</span></div><img src="/img/labo.jpg?v=2" alt="Page d'accueil du labo Endam Digital" width="1280" height="800" loading="lazy"></a>
     <div>
       <span class="kind">Cours et tutos gratuits</span>
-      <h2>Le labo : apprends l'électronique et le code en manipulant</h2>
+      <h3>Le labo</h3>
       <p class="for"><b>Pour qui ?</b> Les curieux qui débutent, et ceux qui veulent passer à la programmation.</p>
-      <p class="d">Des cours pas à pas autour du Raspberry Pi, du Sense HAT et du Flipper Zero : les schémas, le code et les commandes, sans rien supposer. Gratuits, sans inscription, en français et en anglais.</p>
+      <p class="d">Apprends l'électronique et le code en manipulant, avec des cours pas à pas autour du Raspberry Pi, du Sense HAT et du Flipper Zero : les schémas, le code et les commandes, sans rien supposer. Gratuits, sans inscription, en français et en anglais.</p>
       <ul class="courses">
         <li><b>Tu débutes</b><span>Découvrir le Raspberry Pi : la carte, le matériel utile et la première mise en route.</span></li>
         <li><b>Tu veux programmer</b><span>Le Sense HAT en Scratch avec des blocs, puis en Python pour aller plus loin.</span></li>
@@ -161,7 +161,6 @@ header nav a.nsup{background:var(--pink);color:var(--ink);padding:8px 15px;borde
       </ul>
       <div class="acts"><a class="btn" href="https://labo.endam-digital.com/" data-goatcounter-click="clic-cours">Voir les cours</a><a class="lk" href="https://labo.endam-digital.com/cours-decouvrir-raspberry-pi.html" data-goatcounter-click="clic-cours-premier">Commencer par le premier cours</a></div>
     </div>
-    <a class="shot" href="https://labo.endam-digital.com/" aria-label="Ouvrir le labo" data-goatcounter-click="clic-cours-capture"><div class="bar"><i></i><i></i><i></i><span>labo.endam-digital.com</span></div><img src="/img/labo.jpg?v=2" alt="Page d'accueil du labo Endam Digital" width="1280" height="800" loading="lazy"></a>
   </div>
 </section>
 
@@ -220,12 +219,12 @@ header nav a.nsup{background:var(--pink);color:var(--ink);padding:8px 15px;borde
     <h2>Comment c'est construit</h2>
     <p class="sub">Un atelier tenu par une seule personne, avec quelques règles simples.</p>
     <div class="grid">
-      <div style="--c:var(--mint)"><h3>Des sites légers</h3><p>Pages statiques hébergées sur GitHub Pages, polices servies par le site, statistiques GoatCounter sans cookie. Ni publicité ni pisteur.</p></div>
+      <div style="--c:var(--mint)"><h3>Des sites légers</h3><p>Pages statiques hébergées sur GitHub Pages, polices servies par le site, statistiques GoatCounter sans cookie. Ni bannière publicitaire ni pisteur.</p></div>
       <div style="--c:var(--sky)"><h3>L'IA côté serveur</h3><p>Les fonctions d'IA passent par un relais Cloudflare qui garde les clés secrètes, limite les abus et filtre les contenus. Rien n'est conservé.</p></div>
       <div style="--c:var(--pink)"><h3>Testé avant d'être publié</h3><p>Chaque cours est refait de bout en bout sur du vrai matériel avant d'être publié. Le code est fourni en entier, limites comprises.</p></div>
       <div style="--c:var(--sun)"><h3>Un atelier solo</h3><p>Les projets avancent au fil du temps libre et certains restent en bêta. Chaque retour aide à les améliorer.</p></div>
     </div>
-    <a class="lk" href="https://github.com/Endam-creator/Vitrine/issues/new" target="_blank" rel="noopener" data-goatcounter-click="lien-retour">Envoyer un retour</a>
+    <a class="lk" href="https://tally.so/r/9NO7O4" target="_blank" rel="noopener" data-goatcounter-click="lien-retour">Envoyer un retour</a>
   </div>
 </section>
 
@@ -259,9 +258,11 @@ header nav a.nsup{background:var(--pink);color:var(--ink);padding:8px 15px;borde
       <span class="st">Objectif en cours</span>
       <h3>Qui est le vrai ? sur Android</h3>
       <p>Le compte développeur Google Play coûte 25 $, payés une seule fois.</p>
+      <div class="jauge" hidden>
       <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" aria-label="Collecte"><div id="fill"></div></div>
       <div class="row"><span id="recu">0 $ sur 25 $</span><span id="msg"></span></div>
       <small>Mise à jour à la main après chaque don, sous quelques jours.</small>
+      </div>
       <ol><li>Ensuite, les API d'IA du jeu</li><li>Puis les illustrations et la musique de L'Héritage</li><li>Plus tard, la version iPhone</li></ol>
     </div>
   </div>
@@ -312,6 +313,8 @@ document.getElementById("list").innerHTML=P.map((p,i)=>`<section class="band${i%
 const G=document.querySelector(".goal"),r=parseFloat(G.dataset.recu)||0,o=parseFloat(G.dataset.objectif)||25,pct=Math.min(100,Math.round(r/o*100));
 document.getElementById("recu").textContent=r+" $ sur "+o+" $";
 document.getElementById("msg").textContent=r<=0?"Le premier don lance la barre":pct>=100?"Objectif atteint, merci !":pct+" %";
+/* La jauge reste masquée tant que data-recu vaut 0. */
+G.querySelector(".jauge").hidden=r<=0;
 requestAnimationFrame(()=>document.getElementById("fill").style.width=pct+"%");
 document.querySelector(".meter").setAttribute("aria-valuenow",r);
 document.getElementById("y").textContent=new Date().getFullYear();
